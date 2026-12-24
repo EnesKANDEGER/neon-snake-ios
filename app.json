@@ -1,17 +1,18 @@
 {
   "expo": {
-    "name": "neon-snake-ios",
+    "name": "Neon Snake",
     "slug": "neon-snake-ios",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#05070B",
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#05070B",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -19,7 +20,14 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "bundler": "metro",
+      "name": "Neon Snake",
+      "shortName": "Neon Snake",
+      "display": "standalone",
+      "themeColor": "#05070B",
+      "backgroundColor": "#05070B",
+      "startUrl": "/",
+      "favicon": "./public/apple-touch-icon.png"
     }
   }
 }
